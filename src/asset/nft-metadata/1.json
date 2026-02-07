@@ -1,0 +1,19 @@
+{
+  "name": "My Foundry NFT #1",
+  "description": "An ERC721 NFT minted on Sepolia using Foundry and OpenZeppelin.",
+  "image": "ipfs://bafkreidpk5mizfnkpnpqq3gf5axeywlbdw3koeawa5gvk37bnfyndpmlji",
+  "attributes": [
+    {
+      "trait_type": "Framework",
+      "value": "Foundry"
+    },
+    {
+      "trait_type": "Standard",
+      "value": "ERC721"
+    },
+    {
+      "trait_type": "Storage",
+      "value": "IPFS"
+    }
+  ]
+}
